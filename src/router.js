@@ -12,6 +12,7 @@ import nsrcView from './components/nsrcView.vue';
 import nsrcDetail from './components/nsrcDetail.vue';
 import TopAlbums2024 from './components/TopAlbums2024.vue';
 import TopAlbums2025 from './components/TopAlbums2025.vue';
+import TopAlbums2026 from './components/TopAlbums2026.vue';
 import DefSpringList from './components/DefSpringList.vue';
 
 const routes = [
@@ -62,6 +63,12 @@ const routes = [
     path: '/top2025/',
     name: 'TopAlbums2025',
     component: TopAlbums2025,
+    props: true,
+  },
+    {
+    path: '/top2026/',
+    name: 'TopAlbums2026',
+    component: TopAlbums2026,
     props: true,
   },
   { path: '/listspring', component: DefSpringList },
